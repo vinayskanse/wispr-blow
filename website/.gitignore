@@ -1,0 +1,7 @@
+# Built by the app's scripts; copied in with `bun run dmg`.
+public/WisprBlow.dmg
+.firebase/
+public/install.sh
+# Update archives copied in for deploy
+public/*.app.tar.gz
+public/*.app.tar.gz.sig

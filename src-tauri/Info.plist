@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Wispr Blow listens only while you are dictating.</string>
+  <key>NSAudioCaptureUsageDescription</key>
+  <string>Wispr Blow records the sound playing on this Mac only when you start meeting notes.</string>
+  <key>NSCalendarsFullAccessUsageDescription</key>
+  <string>Wispr Blow reads your calendar to show today's meetings and name your meeting notes. It stays on this Mac.</string>
+</dict>
+</plist>

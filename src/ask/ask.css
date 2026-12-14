@@ -1,0 +1,14 @@
+/* The window is 340 x 170 and see-through; prompt.rs knows these sizes. */
+body.below #root { align-items: flex-start; }
+html, body, #root { margin: 0; height: 100%; background: transparent; overflow: hidden; }
+body { font: 13px/1.45 -apple-system, BlinkMacSystemFont, sans-serif; color: #f2f2f2; user-select: none; cursor: default; }
+#root { display: flex; align-items: flex-end; justify-content: center; }
+.card { width: 100%; box-sizing: border-box; padding: 12px 14px; border-radius: 16px; background: #141414; border: 1px solid #ffffff55; animation: rise 0.2s ease both; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+header { display: flex; align-items: center; gap: 9px; }
+header strong { flex: 1; font-size: 13.5px; }
+p { margin: 6px 0 10px; opacity: 0.75; font-size: 12.5px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+footer { display: flex; justify-content: flex-end; gap: 8px; }
+button { font: inherit; color: inherit; border: 1px solid #2c2c2c; background: #1c1c1c; border-radius: 999px; padding: 5px 14px; cursor: pointer; }
+button.yes { background: #f2f2f2; border-color: #f2f2f2; color: #0a0a0a; font-weight: 600; }
+button.close { border: 0; background: none; padding: 2px 4px; opacity: 0.55; }

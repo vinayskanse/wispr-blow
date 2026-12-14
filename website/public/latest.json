@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "Renamed to Wispr Blow.",
+  "pub_date": "2026-12-14T18:39:53Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFI0aE1oVm1DaE5QOFZiYnZlQ1VkRHc0em1nNWRXcTVOQ2xscW1FSEs5Mm5helBCTkNaRkQ1YlZEWjZUREwrQ3crL0w0WDY2QnJJRjFGZE1iZGtzV203Q0UrL2hlcFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MjczNTkwCWZpbGU6V2lzcHIgQmxvdy5hcHAudGFyLmd6CXZlcnNpb246MC4xLjAKS1VNN3ZEbzA2YXdwVk5EYkdZTllFSjBORjlWQUJKS3ZtZWNZQUNDOVZ1L0RqclZpMGw0K1d1WnJxenVRRkNZcEtpTU9NT0h6MC9VYlBmZDJ2dEFWQ3c9PQo=",
+      "url": "https://wisprblow.web.app/WisprBlow-0.1.0.app.tar.gz"
+    }
+  }
+}

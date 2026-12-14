@@ -1,0 +1,16 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the app's windows",
+  "windows": [
+    "main",
+    "bar",
+    "notes",
+    "ask"
+  ],
+  "permissions": [
+    "core:default",
+    "macos-permissions:default",
+    "core:window:allow-start-dragging"
+  ]
+}

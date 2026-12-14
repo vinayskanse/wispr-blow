@@ -1,0 +1,8 @@
+{
+  "hosting": {
+    "site": "wisprblow",
+    "public": "dist",
+    "predeploy": ["bun run build"],
+    "ignore": ["firebase.json", "**/.*", "**/*.dmg"]
+  }
+}

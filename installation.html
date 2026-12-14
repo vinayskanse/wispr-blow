@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Installing Wispr Blow</title>
+<style>
+  :root { color-scheme: light dark; --line: #8884; --accent: #2f8fdd; }
+  body { font: 16px/1.55 -apple-system, sans-serif; max-width: 740px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 12px; }
+  h2 { font-size: 19px; margin: 40px 0 8px; padding-top: 24px; border-top: 1px solid var(--line); }
+  h2 b { display: inline-block; width: 28px; height: 28px; margin-right: 8px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 15px; line-height: 28px; text-align: center; }
+  img { display: block; max-width: 100%; height: auto; margin: 16px 0; border-radius: 10px; }
+  .mac { max-width: 270px; margin: 16px 0; padding: 18px; border-radius: 18px; background: #2b2b2e; color: #fff; font-size: 14px; line-height: 1.4; }
+  .mac.wide { max-width: 440px; }
+  .mac p { margin: 0 0 12px; }
+  .mac span { display: block; margin-top: 8px; padding: 6px 12px; border-radius: 999px; background: #55555a; text-align: center; }
+  .mac span.blue { background: #0a7aff; }
+  .mac.wide span { display: table; margin-left: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { padding: 8px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+  .note { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
+</style>
+</head>
+<body>
+<h1>Installing Wispr Blow on your Mac</h1>
+<p>Wispr Blow is not on the App Store and has no paid Apple developer account behind it. So the first time you open it, macOS stops it and asks you to allow it yourself. This takes about two minutes and you only do it once.</p>
+<p class="note"><strong>You need:</strong> a Mac with Apple silicon (M1 or newer), macOS 14 or newer (14.6 or newer for meeting notes), an internet connection for the first launch, and a few GB of free space.</p>
+
+<h2><b>1</b>Copy the app</h2>
+<p>In the Wispr Blow window that opened from the download, drag <strong>Wispr Blow</strong> onto <strong>Applications</strong>. Then open Wispr Blow from your Applications folder.</p>
+
+<h2><b>2</b>macOS blocks it: click "Done"</h2>
+<p>This is expected. Click <strong>Done</strong>, not "Move to Bin".</p>
+<div class="mac"><p><strong>“Wispr Blow.app” Not Opened</strong></p><p>Apple could not verify “Wispr Blow.app” is free of malware that may harm your Mac or compromise your privacy.</p><span>Done</span><span class="blue">Move to Bin</span></div>
+
+<h2><b>3</b>Allow it in System Settings</h2>
+<p>Open <strong>System Settings &gt; Privacy &amp; Security</strong>, scroll down to <strong>Security</strong>, and click <strong>Open Anyway</strong> next to "Wispr Blow.app was blocked".</p>
+<div class="mac wide"><p><strong>Security</strong></p><p>“Wispr Blow.app” was blocked to protect your Mac.</p><span>Open Anyway</span></div>
+
+<h2><b>4</b>Confirm</h2>
+<p>In the next box, click <strong>Open Anyway</strong> (the middle button), not "Move to Bin".</p>
+<div class="mac"><p><strong>Open “Wispr Blow.app”?</strong></p><p>Apple is not able to verify that it is free from malware that could harm your Mac or compromise your privacy.</p><span class="blue">Move to Bin</span><span>Open Anyway</span><span>Done</span></div>
+
+<h2><b>5</b>Enter your password</h2>
+<p>Use Touch ID, or click <strong>Use Password...</strong> and type your Mac's password.</p>
+<img src="installation_assets/04-password.png" width="250" alt="Touch ID or password prompt">
+
+<h2><b>6</b>Set up Wispr Blow</h2>
+<p>Press the button on each line. A tick appears once macOS has allowed it. <strong>Continue</strong> works after the first two; the other two are recommended.</p>
+<table>
+<tr><th>Step</th><th>What to do</th><th>Why</th></tr>
+<tr><td>Microphone</td><td>Click <strong>Allow</strong></td><td>Wispr Blow listens only while you are dictating</td></tr>
+<tr><td>Device Control and Data Access</td><td>Click <strong>Allow</strong>, then switch Wispr Blow on in the list</td><td>To type into other apps and use the fn key</td></tr>
+<tr><td>System audio</td><td>Click <strong>Allow</strong></td><td>Meeting notes: to hear the other people on a call</td></tr>
+<tr><td>Free up the fn key</td><td>Click <strong>Open</strong>, set "Press 🌐 key to" to <strong>Do Nothing</strong></td><td>So a tap on fn does not open emoji</td></tr>
+</table>
+<p>On macOS older than 27, "Device Control and Data Access" is called <strong>Accessibility</strong>.</p>
+
+<h2><b>7</b>Wait for the models</h2>
+<p>Wispr Blow downloads its speech and text cleanup models by itself the first time (a few GB, once). The setup screen shows the progress. Dictation starts after the speech model is in; until the cleanup model is in, text is typed as you said it.</p>
+
+<h2>Using it</h2>
+<ul>
+<li><strong>Dictate:</strong> tap <strong>fn</strong>, speak, tap <strong>fn</strong> again. The text is typed where your cursor is.</li>
+<li><strong>Meeting notes:</strong> press <strong>fn + M</strong>.</li>
+</ul>
+<p>Wispr Blow keeps running in the background. Open it from Applications to see its window. Your voice is processed on your Mac and is not sent anywhere.</p>
+
+<h2>If something goes wrong</h2>
+<ul>
+<li><strong>No "Open Anyway" button:</strong> open Wispr Blow once more, click Done, and look again. The button shows for about an hour after a blocked attempt.</li>
+<li><strong>Nothing is typed:</strong> check that Wispr Blow is on in Privacy &amp; Security, under Device Control and Data Access. If it is already on, remove it from the list and add it again.</li>
+<li><strong>fn opens emoji:</strong> redo "Free up the fn key" above.</li>
+</ul>
+<p>Feedback (bugs, dislikes, kind words): <strong>Settings &gt; Send feedback</strong>.</p>
+</body>
+</html>
