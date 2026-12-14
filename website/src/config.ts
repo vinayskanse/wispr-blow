@@ -7,7 +7,7 @@ export const APP_NAME = "Wispr Blow";
 export const SITE_URL = "https://wisprblow.web.app";
 
 /* The address of the DMG people download. Empty shows "coming soon". */
-export const DOWNLOAD_URL: string = "https://github.com/vinayskanse/homebrew-tap/releases/download/wispr-blow-v0.1.0/WisprBlow.dmg";
+export const DOWNLOAD_URL: string = "https://github.com/vinayskanse/homebrew-tap/releases/download/wispr-blow-v0.1.1/WisprBlow.dmg";
 
 export const BREW_COMMAND = "brew install vinayskanse/tap/wispr-blow";
 

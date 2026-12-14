@@ -6,7 +6,7 @@
 # the address below, checked against its published checksum.
 set -eu
 
-BASE="${WISPRBLOW_URL:-https://github.com/vinayskanse/homebrew-tap/releases/download/wispr-blow-v0.1.0}"
+BASE="${WISPRBLOW_URL:-https://github.com/vinayskanse/homebrew-tap/releases/download/wispr-blow-v0.1.1}"
 DEST="${WISPRBLOW_DEST:-/Applications}"
 
 [ "$(uname -s)" = Darwin ] || { echo "Wispr Blow is for Mac." >&2; exit 1; }
