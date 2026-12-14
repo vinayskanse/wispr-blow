@@ -71,12 +71,14 @@ function bySetup(timed: Record[]) {
 }
 
 /** How long the text takes to appear, live, by message length and pair of models. */
-/** Dictations one percent of this battery pays for, once enough have been measured. */
+/** Words one percent of this battery pays for, once enough dictations have been measured.
+    By word, not by dictation: one very long recording then counts for what it wrote. */
 const perPercent = (list: Record[], capacity: number) => {
   const measured = list.filter((r) => (r.joules ?? 0) > 0);
   if (measured.length < 5) return "–";
-  const each = sum(measured, (r) => r.joules ?? 0) / measured.length;
-  return Math.floor((capacity * 36) / each).toLocaleString();
+  const words = sum(measured, (r) => r.words);
+  if (!words) return "–";
+  return Math.floor((capacity * 36 * words) / sum(measured, (r) => r.joules ?? 0)).toLocaleString();
 };
 
 function Speed({ records, battery, onModels }: { records: Record[]; battery: number; onModels: () => void }) {
@@ -115,7 +117,7 @@ function Speed({ records, battery, onModels }: { records: Record[]; battery: num
                 {LENGTHS.map((l) => (
                   <th key={l.name}>{l.name}</th>
                 ))}
-                <th>Dictations per 1% battery</th>
+                <th>Words per 1% battery</th>
               </tr>
             </thead>
             <tbody>
@@ -201,7 +203,7 @@ function Insights({ onModels }: { onModels: () => void }) {
       totalEnergy > 0 && `Energy used: ${showEnergy(totalEnergy)}. ${batteryLine(wattHours(totalEnergy), battery)}`,
       ...bySetup(records.filter((r) => r.wait_ms > 0)).map(([setup, list]) => {
         const each = perPercent(list, capacity);
-        const cost = each === "–" ? "" : `, ${each} dictations per 1% battery`;
+        const cost = each === "–" ? "" : `, ${each} words per 1% battery`;
         return `${setup}: ${list.length} dictations, ${average(list)} average wait${cost}`;
       }),
     ];
