@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { track } from "../analytics";
 import { FAQ } from "../content";
 
 export default function Faq() {
@@ -10,7 +11,7 @@ export default function Faq() {
         <div className="rail" aria-hidden="true" style={{ gridRow: `1 / span ${FAQ.length}` }} />
         {FAQ.map(([question, answer], i) => (
           <details key={question} name="faq" open={open === i}>
-            <summary style={{ gridRow: i + 1 }} onClick={(e) => { e.preventDefault(); setOpen(i); }}>{question}</summary>
+            <summary style={{ gridRow: i + 1 }} onClick={(e) => { e.preventDefault(); setOpen(i); track("faq_open", { question: question.slice(0, 80), position: i + 1 }); }}>{question}</summary>
             <p>{answer}</p>
           </details>
         ))}

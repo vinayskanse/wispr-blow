@@ -15,7 +15,7 @@ const page = (build: boolean): Plugin => ({
             attrs: {
               "http-equiv": "Content-Security-Policy",
               content:
-                "default-src 'self'; connect-src 'self' https:; img-src 'self' https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; base-uri 'none'",
+                "default-src 'self'; script-src 'self' https://www.googletagmanager.com; connect-src 'self' https:; img-src 'self' https://i.ytimg.com https://www.google-analytics.com https://www.googletagmanager.com https://*.google-analytics.com; frame-src https://www.youtube-nocookie.com; base-uri 'none'",
             },
             injectTo: "head-prepend",
           },

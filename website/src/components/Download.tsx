@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { track } from "../analytics";
 import { APP_NAME, BREW_COMMAND, CURL_COMMAND, DOWNLOAD_URL } from "../config";
 
 const WAYS = ["Download", "Homebrew", "Terminal"] as const;
@@ -14,6 +15,7 @@ function Command({ text }: { text: string }) {
         onClick={() =>
           navigator.clipboard.writeText(text).then(() => {
             setCopied(true);
+            track("copy_command", { command: text.startsWith("brew") ? "homebrew" : "terminal" });
             setTimeout(() => setCopied(false), 1500);
           })
         }
@@ -50,7 +52,7 @@ export default function Download() {
           <p>Free, for Apple silicon Macs with macOS 14 or newer.</p>
           <div className="ways" role="tablist" aria-label="Ways to install">
             {WAYS.map((name) => (
-              <button key={name} type="button" role="tab" aria-selected={way === name} onClick={() => setWay(name)}>
+              <button key={name} type="button" role="tab" aria-selected={way === name} onClick={() => { setWay(name); track("install_tab", { tab: name }); }}>
                 {name}
               </button>
             ))}
